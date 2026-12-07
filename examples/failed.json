@@ -1,0 +1,8 @@
+{
+  "artifacts": {"layout": [], "cover": "print-cleared", "page_count": 2},
+  "checks": [
+    {"name": "page quality", "kind": "pages", "inputs": ["converted", "page_count"]},
+    {"name": "conversion", "kind": "convert", "inputs": ["layout"], "output": "converted"},
+    {"name": "cover license", "kind": "license", "inputs": ["cover"]}
+  ]
+}
